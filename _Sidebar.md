@@ -1,4 +1,4 @@
 ### [Tech Blog](home)
 
-- [1.0 ver Blog](Jekyll-blog) : Jekyll io blog
-- [2.0 ver Blog](Velog-blog): Velog blog
+- [1.0 ver Jekyll io Blog](Jekyll-blog) : 2020.07.01 ~ 2021.07.08
+- [2.0 ver Velog Blog](Velog-blog) : 2021.07.08 ~ 
